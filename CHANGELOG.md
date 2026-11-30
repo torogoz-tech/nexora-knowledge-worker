@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1
+
+- Upgrade shared job-store dependencies to the immutable 0.4.1 release.
+
 ## 0.4.0
 
 - Extract knowledge synthesis, RAG processing, daily developer analysis, and rating refresh into an independently scalable worker.
